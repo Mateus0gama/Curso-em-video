@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Fotos mais lindas do mundo!</title>
+</head>
+<body>
+    <h1>Imagens dinânmicas</h1>
+    <p>
+        Exercício elaborado para podermos exibir imagens de tamanhos diferentes a meidda que você muda o dispositivo que está utilizando.
+    </p>
+
+    <!-- Imagens dinâmicas, funciona quase com if else, pode ser configurado do menor para o maior, ou do maior para o menor.-->
+    <picture>
+        <source media="(max-width: 750px)" srcset="fotos.png/500px.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="fotos.png/700px.png" type="image/png">
+        <img src="fotos.png/1000px.jpg" alt="Imagem 1000pixel">
+    </picture>
+</body> 
+</html>
